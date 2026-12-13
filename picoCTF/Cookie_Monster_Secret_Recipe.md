@@ -1,0 +1,6 @@
+Cookie Monster Secret Recipe
+
+academy{c00k1e_m0nster_l0ves_c00kies_5AEB592E}
+
+
+/// by @Xegerol ///	
