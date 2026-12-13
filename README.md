@@ -8,7 +8,7 @@
 ---
 
 ## picoCTF
-Ё
+
 | Задание | Скриншот | Категория | Флаг | Райтап |
 | --- | --- | --- | --- | --- |
 | [Scavenger Hunt](https://learn.cylabacademy.org/library/161?page=1) | ![Scavenger Hunt](img/Scavenger_Hunt.png) | Web Exploitation | `academy{th4ts_4_l0t_0f_pl4c3s_2_lO0k_dbfd80a}` |  |
